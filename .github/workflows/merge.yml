@@ -1,0 +1,51 @@
+name: Merge Rules
+
+on:
+  schedule:
+    # UTC 04:00 = 北京时间 12:00
+    - cron: '0 4 * * *'
+  workflow_dispatch:
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download and merge
+        run: |
+          set -e
+          curl -sL https://adguardteam.github.io/HostlistsRegistry/assets/filter_1.txt -o f1.txt
+          curl -sL https://adguardteam.github.io/HostlistsRegistry/assets/filter_29.txt -o f29.txt
+
+          # 校验下载完整性
+          test -s f1.txt
+          test -s f29.txt
+
+          {
+            echo "! Title: Merged AdGuard Home DNS Rules"
+            echo "! Description: AdGuard DNS filter + CHN AdRules DNS List, deduplicated"
+            echo "! Homepage: https://github.com/Savues/adguard-rules"
+            echo "! Last modified: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            echo "! Sources: filter_1 (AdGuard DNS), filter_29 (CHN: AdRules DNS)"
+            echo "!"
+            cat f1.txt f29.txt | grep -vE '^!|^$|^\[' | sed 's/\r//' | sort -u
+          } > merged.txt
+
+          echo "Rules: $(wc -l < merged.txt)"
+          echo "Size: $(wc -c < merged.txt) bytes"
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add merged.txt
+          if git diff --cached --quiet; then
+            echo "no changes"
+            exit 0
+          fi
+          git commit -m "rules: update $(date -u +%F)"
+          git push
