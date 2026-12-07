@@ -3,6 +3,13 @@
 ! Generated from SS wblist.conf (2026-12-07T14:52:56Z)
 ! Source domains: 7237
 !
+!
+! WARNING: This list is INEFFECTIVE as a filter!
+! AdGuard Home only honours $dnsrewrite in user_rules (custom rules),
+! NOT in subscribed filters. Verified on 0.107.80 (2026-12-07).
+! It is kept as a reference/machine-readable source for generating
+! user_rules entries (e.g. a top-N subset).
+!
 ||000webhost.com^$dnsrewrite=NOERROR;AAAA;
 ||030buy.com^$dnsrewrite=NOERROR;AAAA;
 ||0rz.tw^$dnsrewrite=NOERROR;AAAA;
