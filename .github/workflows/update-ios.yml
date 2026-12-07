@@ -17,7 +17,7 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: 生成 iOS 中文补充包
+      - name: 生成 Safari 补充包
         run: python3 update-ios.py
 
       - name: 提交
