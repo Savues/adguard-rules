@@ -21,20 +21,24 @@ jobs:
           curl -sL https://adguardteam.github.io/HostlistsRegistry/assets/filter_1.txt -o f1.txt
           curl -sL https://adguardteam.github.io/HostlistsRegistry/assets/filter_29.txt -o f29.txt
           curl -sL https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt -o fhz.txt
+          curl -sL https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt -o fanti.txt
 
           # 校验下载完整性
           test -s f1.txt
           test -s f29.txt
           test -s fhz.txt
+          test -s fanti.txt
+          # anti-AD 是纯域名，转成 AdBlock 格式统一
+          grep -vE '^#|^$' fanti.txt | sed 's/^/||/; s/$/^/' > fanti_ab.txt
 
           {
             echo "! Title: Merged AdGuard Home DNS Rules"
-            echo "! Description: AdGuard DNS filter + CHN AdRules DNS List, deduplicated"
+            echo "! Description: AdGuard DNS filter + CHN AdRules DNS List + HaGeZi Multi NORMAL + anti-AD, deduplicated"
             echo "! Homepage: https://github.com/Savues/adguard-rules"
             echo "! Last modified: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-            echo "! Sources: filter_1 (AdGuard DNS), filter_29 (CHN: AdRules DNS), HaGeZi Multi NORMAL"
+            echo "! Sources: filter_1 (AdGuard DNS), filter_29 (CHN: AdRules DNS), HaGeZi Multi NORMAL, anti-AD"
             echo "!"
-            cat f1.txt f29.txt fhz.txt | grep -vE '^!|^$|^\[' | sed 's/\r//' | sort -u
+            cat f1.txt f29.txt fhz.txt fanti_ab.txt | grep -vE '^!|^$|^\[' | sed 's/\r//' | sort -u
           } > merged.txt
 
           echo "Rules: $(wc -l < merged.txt)"
