@@ -94,3 +94,22 @@ adguard-rules/
 - Safari 每个 content blocker 上限 150,000 条（iOS 15+），当前 37k 无压力
 - 手机离开家庭网络后 DNS 规则失效，此时纯域名兜底只剩 anti-AD 的 413 条 —— 这是"严格互补"的代价；
   如需更强离家保护，可在 `update-ios.py` 的 `SOURCES` 里加 EasyPrivacy，或关闭 DNS 覆盖过滤
+---
+
+## SS 分流规则（ss/）
+
+给路由器 Shadowsocks 用的分流规则，由 GitHub Actions 每周自动更新。
+
+| 文件 | 用途 | 行数 |
+|---|---|---|
+| `ss/rules/proxy-domains.txt` | 墙外域名（走代理 DNS） | ~7,500 |
+| `ss/rules/cn-routes.txt` | 国内 IP 段（直连） | ~3,870 |
+
+订阅地址：
+
+```
+https://raw.githubusercontent.com/Savues/adguard-rules/main/ss/rules/proxy-domains.txt
+https://raw.githubusercontent.com/Savues/adguard-rules/main/ss/rules/cn-routes.txt
+```
+
+更新机制见 `ss/README.md` 与 workflow `update-ss-rules.yml`。

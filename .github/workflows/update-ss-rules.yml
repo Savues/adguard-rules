@@ -1,0 +1,76 @@
+name: Update SS rules
+
+# 每周从上游拉取规则，合并后提交到 rules/
+# 路由器只用 raw 链接订阅 rules/ 下的两个文件
+
+on:
+  schedule:
+    - cron: '0 3 * * 0'          # 每周日 03:00 UTC = 11:00 CST
+  workflow_dispatch:
+  push:
+    paths:
+      - 'ss/sources/seed-domains.txt'   # seed 变了就重新合并
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch gfw.txt (v2ray-rules-dat)
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 3 --max-time 120 -o ss/sources/gfw.txt \
+            https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/gfw.txt
+          echo "gfw.txt: $(wc -l < ss/sources/gfw.txt) lines"
+
+      - name: Fetch chnroutes (misakaio, BGP aggregated)
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 3 --max-time 120 -o ss/sources/chnroutes.txt \
+            https://raw.githubusercontent.com/misakaio/chnroutes2/master/chnroutes.txt
+          echo "chnroutes: $(wc -l < ss/sources/chnroutes.txt) lines"
+
+      - name: Merge proxy-domains (seed + gfw, 只增不减)
+        run: |
+          set -euo pipefail
+          cat ss/sources/seed-domains.txt ss/sources/gfw.txt \
+            | grep -vE '^[[:space:]]*$|^[[:space:]]*#' \
+            | sed 's/[[:space:]]*$//' \
+            | sort -u > ss/rules/proxy-domains.txt
+          N=$(wc -l < ss/rules/proxy-domains.txt)
+          echo "proxy-domains: $N lines"
+          [ "$N" -gt 4000 ] || { echo "FAIL: too few lines"; exit 1; }
+
+      - name: Clean cn-routes
+        run: |
+          set -euo pipefail
+          grep -vE '^[[:space:]]*#|^[[:space:]]*$' ss/sources/chnroutes.txt \
+            | sed 's/[[:space:]]*$//' \
+            > ss/rules/cn-routes.txt
+          N=$(wc -l < ss/rules/cn-routes.txt)
+          echo "cn-routes: $N lines"
+          [ "$N" -gt 3000 ] || { echo "FAIL: too few lines"; exit 1; }
+
+      - name: Commit if changed
+        run: |
+          git config user.name "Savues"
+          git config user.email "Savues@users.noreply.github.com"
+          git add rules/ sources/
+          if git diff --staged --quiet; then
+            echo "no changes"
+          else
+            git commit -m "rules: auto update $(date -u +%F)"
+            git push
+          fi
+
+      - name: Summary
+        run: |
+          echo "### SS rules update" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+          echo "| 文件 | 行数 |" >> $GITHUB_STEP_SUMMARY
+          echo "|---|---|" >> $GITHUB_STEP_SUMMARY
+          echo "| proxy-domains.txt | $(wc -l < ss/rules/proxy-domains.txt) |" >> $GITHUB_STEP_SUMMARY
+          echo "| cn-routes.txt | $(wc -l < ss/rules/cn-routes.txt) |" >> $GITHUB_STEP_SUMMARY
