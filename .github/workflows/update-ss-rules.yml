@@ -10,6 +10,8 @@ on:
   push:
     paths:
       - 'ss/sources/seed-domains.txt'   # seed 变了就重新合并
+      - 'ss/sources/manual.txt'         # 手工补充变了也重新合并
+      - '.github/workflows/update-ss-rules.yml'
 
 jobs:
   update:
