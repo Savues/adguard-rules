@@ -73,3 +73,24 @@ ss/
 
 本仓库根目录是 AdGuard Home 的广告拦截规则（`merged.txt`、`aaaa-block.txt`、`ios/`）。
 `ss/` 目录是 Shadowsocks 的分流规则，两者用途不同，更新互不影响。
+
+## 域名审计（只读）
+
+```sh
+# 本地或 Actions → Audit SS domains (read-only)
+python3 ss/scripts/audit-domains.py --sources ss/sources
+```
+
+只做一件事：用 1.1.1.1 与 8.8.8.8 查 A 记录，两边都返回 NXDOMAIN 的列为「疑似不存在」，
+输出报告；**不写文件、不提交、不参与合并**。
+
+为什么不自动删除：
+
+| 操作 | 代价 |
+|---|---|
+| 误删一个**被墙**域名 | 该域名解析回被污染的 IP → 流量进 SS 但目标不可达 → **站点不可用** |
+| 保留一个**死**域名 | dnsmasq 每组规则约 112 字节（实测），250–980 条 ≈ 56–220 KB |
+
+风险不对称，所以删除必须人工确认后手动编辑 `sources/seed-domains.txt`。
+另外公共解析器（1.1.1.1 / 8.8.8.8）的判断受地域与瞬时抖动影响，
+抽样验证过 7 个域名（权威 NS 复核全部 NXDOMAIN），但不足以支撑全量自动删除。

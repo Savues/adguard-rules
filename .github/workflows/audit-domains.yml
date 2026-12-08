@@ -1,0 +1,49 @@
+name: Audit SS domains (read-only)
+
+# 只读审计：列出「疑似已不存在」的域名，供人工判断。
+# 不做任何提交，不修改规则文件。
+#
+# 为什么不在 CI 里自动删除：
+#   误删一个被墙域名 → 该站点解析到被污染的 IP → 流量进 SS 但连接目标不可达 → 站点不可用；
+#   而保留一个死域名的代价只有约 112 字节（dnsmasq 每行实测成本）。
+#   风险不对称，所以删除必须由人决定。
+
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "只审计前 N 个域名（0 = 全量）"
+        required: false
+        default: "0"
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run audit (read-only)
+        run: |
+          python3 ss/scripts/audit-domains.py \
+            --sources ss/sources \
+            --limit "${{ inputs.limit || 0 }}" \
+            --workers 32 | tee /tmp/audit-report.txt
+
+      - name: Upload report
+        uses: actions/upload-artifact@v4
+        with:
+          name: domain-audit-report
+          path: /tmp/audit-report.txt
+          retention-days: 30
+
+      - name: Summary
+        run: |
+          {
+            echo "### 域名审计（只读）"
+            echo ""
+            grep -E '^(审计|疑似不存在|查询异常)' /tmp/audit-report.txt || true
+            echo ""
+            echo "完整名单见 artifact \`domain-audit-report\`。"
+          } >> $GITHUB_STEP_SUMMARY
