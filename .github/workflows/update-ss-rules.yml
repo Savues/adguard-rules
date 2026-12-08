@@ -11,6 +11,7 @@ on:
     paths:
       - 'ss/sources/seed-domains.txt'   # seed 变了就重新合并
       - 'ss/sources/manual.txt'         # 手工补充变了也重新合并
+      - 'ss/sources/ai-global.txt'      # AI 规则源变了也重新合并
       - '.github/workflows/update-ss-rules.yml'
 
 jobs:
@@ -35,11 +36,27 @@ jobs:
             https://raw.githubusercontent.com/misakaio/chnroutes2/master/chnroutes.txt
           echo "chnroutes: $(wc -l < ss/sources/chnroutes.txt) lines"
 
+      - name: Fetch AI provider rules (VPSDance/ai-proxy-rules)
+        # AI 服务专用规则集：聚合 v2fly / blackmatrix7 并补全遗漏，每日更新
+        # 只取海外集合 global（cn 集合是国内 AI，不需要走代理）
+        run: |
+          set -euo pipefail
+          if curl -fsSL --retry 3 --max-time 60 -o /tmp/ai-global.list \
+               https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/surge/global.list; then
+            grep -E '^DOMAIN(-SUFFIX)?,' /tmp/ai-global.list \
+              | cut -d, -f2 | tr 'A-Z' 'a-z' | sed 's/[[:space:]]*$//' \
+              | grep -vE '^$' | sort -u > ss/sources/ai-global.txt
+            echo "ai-global: $(wc -l < ss/sources/ai-global.txt) domains"
+          else
+            echo "WARN: 下载失败，保留上一版 ai-global.txt"
+            [ -s ss/sources/ai-global.txt ]
+          fi
+
       - name: Merge proxy-domains (seed + gfw, 只增不减)
         run: |
           set -euo pipefail
           mkdir -p ss/rules
-          cat ss/sources/seed-domains.txt ss/sources/gfw.txt ss/sources/manual.txt \
+          cat ss/sources/seed-domains.txt ss/sources/gfw.txt ss/sources/manual.txt ss/sources/ai-global.txt \
             | grep -vE '^[[:space:]]*$|^[[:space:]]*#' \
             | sed 's/[[:space:]]*$//' \
             | sort -u > /tmp/merged.txt

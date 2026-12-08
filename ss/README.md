@@ -18,6 +18,7 @@ ss/
 │   ├── gfw.txt            自动从 Loyalsoldier/v2ray-rules-dat 拉取
 │   ├── manual.txt         手工补充：DNS 被污染但不在上面两个源里的域名
 │   ├── dead.txt           已确认不存在的域名（人工复核后定稿，合并时排除）
+│   ├── ai-global.txt      AI 服务规则（自动拉取 VPSDance/ai-proxy-rules 的 global 集合）
 │   └── chnroutes.txt      自动从 misakaio/chnroutes2 拉取（BGP 聚合，每天更新）
 ├── rules/
 │   ├── proxy-domains.txt  = seed-domains + gfw.txt + manual.txt（去重排序，只增不减）
@@ -77,7 +78,19 @@ ss/
 
 ## 已确认不存在的域名（dead.txt）
 
-合并规则：`(seed + gfw + manual) − dead`
+合并规则：`(seed + gfw + manual + ai-global) − dead`
+
+### AI 服务为什么单独一个源
+
+`gfwlist` / `Loyalsoldier gfw.txt` / `ACL4SSR ProxyGFWlist` / `blackmatrix7 Proxy` 这些主流表
+**都不收录**新近的 AI 服务（heygen / pika / ideogram / lumalabs 等）——实测这 4 个源加 12 个
+AI 专用规则集，遗漏的 11 个域名里仍有 5 个完全没被任何列表收录。
+
+[VPSDance/ai-proxy-rules](https://github.com/VPSDance/ai-proxy-rules) 是专门做这件事的项目：
+每日同步、聚合 v2fly / blackmatrix7 并补全遗漏，分 `global` / `cn` / `coding` / `model` / `media`。
+本仓库只取 `global`（海外，322 条域名），覆盖 103 个常用 AI 域名中的 87 个。
+
+上游地址：`rules/surge/global.list`（Clash 风格 DOMAIN-SUFFIX），CI 转成裸域名后参与合并。
 
 `dead.txt` 是**人工复核后**的定稿，CI 里不做探测、不自动增删。判定依据与复活方法写在该文件头部。
 本次（2026-12-08）收录 713 条，抽样 45/45 经 Google DoH 确认 NXDOMAIN，且与 AGH 查询日志零交叉。
