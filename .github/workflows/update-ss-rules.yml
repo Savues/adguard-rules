@@ -60,7 +60,7 @@ jobs:
         run: |
           git config user.name "Savues"
           git config user.email "Savues@users.noreply.github.com"
-          git add rules/ sources/
+          git add ss/rules/ ss/sources/
           if git diff --staged --quiet; then
             echo "no changes"
           else
