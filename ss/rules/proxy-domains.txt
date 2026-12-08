@@ -462,6 +462,7 @@ askstudent.com
 aspi.org.au
 aspistrategist.org.au
 assembla.com
+assemblyai.com
 assets.bwbx.io
 assets.msn.com
 assets.nxtrace.org
@@ -1341,8 +1342,10 @@ coolloud.org.tw
 coolstuffinc.com
 copilot-proxy.githubusercontent.com
 copilot-workspace.githubnext.com
+copilot.cloud.microsoft
 copilot.microsoft.com
 copilotprodattachments.blob.core.windows.net
+copy.ai
 corumcollege.com
 cos-moe.com
 cosplayjav.pl
@@ -1503,7 +1506,9 @@ debug.com
 deck.ly
 deck.new
 deepai.org
+deepgram.com
 deepinfra.com
+deepl.com
 deepmind.com
 deepmind.google
 deezer.com
@@ -2106,6 +2111,7 @@ freenetproject.org
 freenewscn.com
 freeopenvpn.com
 freeoz.org
+freepik.com
 freess.org
 freessh.us
 freetcp.com
@@ -4167,6 +4173,7 @@ notebooklm.google.com
 notebooklm.googleapis.com
 notepad-plus-plus.org
 notify.dropboxapi.com
+notion.so
 nottinghampost.com
 novelasia.com
 novita.ai
@@ -4731,6 +4738,7 @@ qtrac.eu
 quakemachinex.com
 quantumbooter.net
 questvisual.com
+quillbot.com
 quitccp.org
 quiz.directory
 quora.com
@@ -4823,6 +4831,7 @@ relay.firefox.com
 releaseinternational.org
 religionnews.com
 religioustolerance.org
+remove.bg
 renminbao.com
 rentry.co
 renyurenquan.org
@@ -6261,6 +6270,7 @@ wallsttv.com
 wallzhihu.com
 waltermartin.com
 waltermartin.org
+wandb.ai
 wanderinghorse.net
 wangafu.net
 wangjinbo.org
