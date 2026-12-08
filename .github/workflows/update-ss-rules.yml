@@ -42,7 +42,14 @@ jobs:
           cat ss/sources/seed-domains.txt ss/sources/gfw.txt ss/sources/manual.txt \
             | grep -vE '^[[:space:]]*$|^[[:space:]]*#' \
             | sed 's/[[:space:]]*$//' \
-            | sort -u > ss/rules/proxy-domains.txt
+            | sort -u > /tmp/merged.txt
+
+          # 减去已确认不存在的域名（dead.txt 为人工审核后的定稿，不在 CI 里做探测）
+          if [ -s ss/sources/dead.txt ]; then
+            grep -vxFf ss/sources/dead.txt /tmp/merged.txt > ss/rules/proxy-domains.txt || true
+          else
+            cp /tmp/merged.txt ss/rules/proxy-domains.txt
+          fi
           N=$(wc -l < ss/rules/proxy-domains.txt)
           echo "proxy-domains: $N lines"
           [ "$N" -gt 4000 ] || { echo "FAIL: too few lines"; exit 1; }

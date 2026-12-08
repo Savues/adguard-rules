@@ -17,6 +17,7 @@ ss/
 │   ├── seed-domains.txt   一次性快照（gfwlist + 早期手工条目，之后不再修改）
 │   ├── gfw.txt            自动从 Loyalsoldier/v2ray-rules-dat 拉取
 │   ├── manual.txt         手工补充：DNS 被污染但不在上面两个源里的域名
+│   ├── dead.txt           已确认不存在的域名（人工复核后定稿，合并时排除）
 │   └── chnroutes.txt      自动从 misakaio/chnroutes2 拉取（BGP 聚合，每天更新）
 ├── rules/
 │   ├── proxy-domains.txt  = seed-domains + gfw.txt + manual.txt（去重排序，只增不减）
@@ -73,6 +74,13 @@ ss/
 
 本仓库根目录是 AdGuard Home 的广告拦截规则（`merged.txt`、`aaaa-block.txt`、`ios/`）。
 `ss/` 目录是 Shadowsocks 的分流规则，两者用途不同，更新互不影响。
+
+## 已确认不存在的域名（dead.txt）
+
+合并规则：`(seed + gfw + manual) − dead`
+
+`dead.txt` 是**人工复核后**的定稿，CI 里不做探测、不自动增删。判定依据与复活方法写在该文件头部。
+本次（2026-12-08）收录 713 条，抽样 45/45 经 Google DoH 确认 NXDOMAIN，且与 AGH 查询日志零交叉。
 
 ## 域名审计（只读）
 
