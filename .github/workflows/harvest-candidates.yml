@@ -1,0 +1,55 @@
+name: Harvest blocked-domain candidates (read-only)
+
+# 从热门规则源里筛出「真正被墙」的域名，供人工复核后手工加入 sources/manual.txt。
+# 只读：不提交、不修改任何规则文件。
+#
+# 判定：境外 DoH（dns.google）与国内 DoH（dns.alidns.com）对比
+#   - 两边一致            → 可直接解析，不需要代理解析
+#   - 国内落在已知污染段   → 疑似被墙（建议加入）
+#   - Google NXDOMAIN     → 域名不存在（跳过）
+
+on:
+  workflow_dispatch:
+    inputs:
+      sources:
+        description: "候选源: acl,bm7,ai,loyal 的组合"
+        required: false
+        default: "acl,bm7"
+      limit:
+        description: "只处理前 N 个（0 = 全量）"
+        required: false
+        default: "0"
+
+jobs:
+  harvest:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Harvest (read-only)
+        run: |
+          python3 ss/scripts/harvest-candidates.py \
+            --ours ss/rules/proxy-domains.txt \
+            --dead ss/sources/dead.txt \
+            --sources "${{ inputs.sources || 'acl,bm7' }}" \
+            --limit "${{ inputs.limit || 0 }}" \
+            --workers 32 | tee /tmp/harvest.txt
+
+      - name: Upload report
+        uses: actions/upload-artifact@v4
+        with:
+          name: harvest-candidates
+          path: /tmp/harvest.txt
+          retention-days: 30
+
+      - name: Summary
+        run: |
+          {
+            echo "### 候选域名筛选（只读）"
+            echo ""
+            sed -n '/分类统计/,/建议加入/p' /tmp/harvest.txt | head -20
+            echo ""
+            echo "完整名单见 artifact \`harvest-candidates\`。"
+          } >> $GITHUB_STEP_SUMMARY
