@@ -20,3 +20,18 @@ agnes-ai.com
 
 # ---- AI 编程工具 ----
 api2.cursor.sh
+
+# ---- 可达但存在地区限制风险的 AI 服务（2026-12-08 经 SS 出口实测可用）----
+# 说明：这些域名国内可解析、TCP 可达，但不进规则时依赖「IP 是否国内」被动分流；
+#      显式收进规则可保证 DNS 与 TCP 全程走代理，避免 CDN 边缘节点带来的地区判定差异。
+# 实测出口 179.253.224.137 (US) 下：301/308 正常跳转、200 正常返回。
+notion.so
+deepl.com
+copy.ai
+wandb.ai
+assemblyai.com
+deepgram.com
+remove.bg
+quillbot.com
+freepik.com
+copilot.cloud.microsoft
