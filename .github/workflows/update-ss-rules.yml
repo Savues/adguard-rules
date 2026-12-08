@@ -36,6 +36,7 @@ jobs:
       - name: Merge proxy-domains (seed + gfw, 只增不减)
         run: |
           set -euo pipefail
+          mkdir -p ss/rules
           cat ss/sources/seed-domains.txt ss/sources/gfw.txt \
             | grep -vE '^[[:space:]]*$|^[[:space:]]*#' \
             | sed 's/[[:space:]]*$//' \
@@ -47,6 +48,7 @@ jobs:
       - name: Clean cn-routes
         run: |
           set -euo pipefail
+          mkdir -p ss/rules
           grep -vE '^[[:space:]]*#|^[[:space:]]*$' ss/sources/chnroutes.txt \
             | sed 's/[[:space:]]*$//' \
             > ss/rules/cn-routes.txt
