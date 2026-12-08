@@ -1,0 +1,22 @@
+# 手工补充：DNS 被污染但不在 gfwlist / Loyalsoldier gfw.txt 里的域名
+#
+# 加入标准（2026-12-08 实测，R1D 上逐个验证）：
+#   国内 DNS 解析出的 IP 与代理解析不一致，且国内 IP 无法建立 TCP 443
+#   —— 典型特征是解析到 Facebook/Twitter/Dropbox 的地址段（69.171/199.16/202.160/108.160）
+#
+# 复核方法：tools/ss-deploy/scripts/find-blocked.sh（只读）
+
+# ---- 生成式 AI ----
+dreamstudio.ai
+tensor.art
+playgroundai.com
+krea.ai
+clipdrop.co
+ideogram.ai
+pika.art
+lumalabs.ai
+heygen.com
+agnes-ai.com
+
+# ---- AI 编程工具 ----
+api2.cursor.sh

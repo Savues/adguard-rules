@@ -14,11 +14,12 @@ https://raw.githubusercontent.com/Savues/adguard-rules/main/ss/rules/cn-routes.t
 ```
 ss/
 ├── sources/
-│   ├── seed-domains.txt   一次性快照（现有 customize_black 7,233 条，之后不再修改）
+│   ├── seed-domains.txt   一次性快照（gfwlist + 早期手工条目，之后不再修改）
 │   ├── gfw.txt            自动从 Loyalsoldier/v2ray-rules-dat 拉取
+│   ├── manual.txt         手工补充：DNS 被污染但不在上面两个源里的域名
 │   └── chnroutes.txt      自动从 misakaio/chnroutes2 拉取（BGP 聚合，每天更新）
 ├── rules/
-│   ├── proxy-domains.txt  = seed-domains + gfw.txt（去重排序，只增不减）
+│   ├── proxy-domains.txt  = seed-domains + gfw.txt + manual.txt（去重排序，只增不减）
 │   └── cn-routes.txt      = chnroutes（去注释）
 └── scripts/
     └── update-rules.sh    路由器侧订阅脚本

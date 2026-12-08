@@ -37,7 +37,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p ss/rules
-          cat ss/sources/seed-domains.txt ss/sources/gfw.txt \
+          cat ss/sources/seed-domains.txt ss/sources/gfw.txt ss/sources/manual.txt \
             | grep -vE '^[[:space:]]*$|^[[:space:]]*#' \
             | sed 's/[[:space:]]*$//' \
             | sort -u > ss/rules/proxy-domains.txt
