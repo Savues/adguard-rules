@@ -224,6 +224,7 @@ af.mil
 afantibbs.com
 afr.com
 afreecatv.com
+agnes-ai.com
 agnesb.fr
 agoogleaday.com
 agro.hk
@@ -385,6 +386,7 @@ api.recaptcha.net
 api.shuaiapi.com
 api.steampowered.com
 api.themoviedb.org
+api2.cursor.sh
 apiary.io
 apidocs.linksalpha.com
 apigee.com
@@ -1286,6 +1288,7 @@ clementine-player.org
 cling.omy.sg
 clinica-tibet.ru
 clipconverter.cc
+clipdrop.co
 clipfish.de
 cloakpoint.com
 cloud.dify.ai
@@ -1698,6 +1701,7 @@ dpr.info
 dragonex.io
 dragonsprings.org
 dreamamateurs.com
+dreamstudio.ai
 drepung.org
 drgan.net
 drmingxia.org
@@ -2923,6 +2927,7 @@ heungkongdiscuss.com
 hexieshe.com
 hexieshe.xyz
 hexxeh.net
+heygen.com
 heyuedi.com
 heyzo.com
 hgseav.com
@@ -3202,6 +3207,7 @@ id.heroku.com
 idcflare.com
 idemocracy.asia
 identi.ca
+ideogram.ai
 idiomconnection.com
 idlcoyote.com
 idope.se
@@ -3598,6 +3604,7 @@ korenan2.com
 kpkuang.org
 kqes.net
 kraken.com
+krea.ai
 ksdl.org
 ksnews.com.tw
 kspcoin.com
@@ -3808,6 +3815,7 @@ luckymobile.ca
 ludepress.com
 luke54.com
 luke54.org
+lumalabs.ai
 lupm.org
 lushstories.com
 luxebc.com
@@ -4738,6 +4746,7 @@ pictures.playboy.com
 picturesocial.com
 picuki.com
 pigav.com
+pika.art
 pimg.tw
 pin-cong.com
 pin6.com
@@ -4786,6 +4795,7 @@ play-asia.com
 playboy.com
 playboyplus.com
 player.fm
+playgroundai.com
 playno1.com
 playpcesor.com
 plays.com.tw
@@ -5817,6 +5827,7 @@ tellme.pw
 temu.com
 tenacy.com
 tenor.com
+tensor.art
 tensorflow.org
 tenzinpalmo.com
 terabox.com
