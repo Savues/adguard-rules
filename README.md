@@ -113,3 +113,12 @@ https://raw.githubusercontent.com/Savues/adguard-rules/main/ss/rules/cn-routes.t
 ```
 
 更新机制见 `ss/README.md` 与 workflow `update-ss-rules.yml`。
+
+## 规则使用率实测（2026-12-10）
+
+- 加载 351,195 条，3 天日志内**实际触发 554 条（0.16%）**
+- 8 条规则覆盖 50% 拦截，128 条覆盖 90%
+- 新增域名 90.5% 来自 HaGeZi multi（该列表每天 release 2 次）
+- **换 HaGeZi `light.txt`：实测 0 命中损失**（546 条命中里 multi 覆盖 324、light 321，仅 multi 独有 = 0）
+- 预计规则 351k → 约 270k，AGH RSS 101 MB → 78–82 MB
+- 暂不执行，继续观察内存
