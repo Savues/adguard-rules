@@ -217,6 +217,8 @@ ai.google
 ai.google.dev
 ai.meta.com
 ai.studio
+aicode.clients.google.com
+aicode.clients6.google.com
 aicode.googleapis.com
 aicu.cc
 aida.googleapis.com
@@ -258,7 +260,9 @@ aliengu.com
 alive.bar
 aljazeera.com
 aljazeera.net
+alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
+alkalimakersuite-pa.clients.google.com
 alkalimakersuite-pa.clients6.google.com
 alkasir.com
 allcoin.com
@@ -350,6 +354,7 @@ antigravity-unleash.goog
 antigravity.google
 antigravity.google.com
 antigravity.googleapis.com
+antigravity.static.usercontent.goog
 antiwave.net
 antpool.com
 antspace.dev
@@ -921,6 +926,7 @@ businessweek.com
 busu.org
 busytrade.com
 buy.yahoo.com.tw
+buygpt.pro
 buzzhand.com
 buzzhand.net
 buzzorange.com
@@ -6304,6 +6310,7 @@ wearn.com
 web.dev
 web2project.net
 webbang.net
+webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
 webevader.org
 webfreer.com
