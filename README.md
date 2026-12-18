@@ -8,14 +8,14 @@
 https://raw.githubusercontent.com/Savues/adguard-rules/main/merged.txt
 ```
 
-**四源合并，335,228 条**（去重 51%）：
+**四源合并，309,444 条**（去重约 51%）：
 
 | 源 | 规则数 |
 |---|---|
-| AdGuard DNS filter | 200,555 |
-| CHN: AdRules DNS | 221,837 |
-| HaGeZi Multi NORMAL | 158,895 |
-| anti-AD | 108,784 |
+| AdGuard DNS filter | 206,387 |
+| CHN: AdRules DNS | 228,293 |
+| HaGeZi Light | 91,843 |
+| anti-AD | 110,307 |
 
 - 更新：GitHub Actions 每天 UTC 04:00（北京 12:00）
 - 格式：AdBlock（`||domain^`），适合 AdGuard Home / Pi-hole
@@ -76,7 +76,7 @@ https://raw.githubusercontent.com/Savues/adguard-rules/main/ios/safari-supplemen
 
 ```
 adguard-rules/
-├── merged.txt                    DNS 规则（335,228 条）
+├── merged.txt                    DNS 规则（309,444 条）
 ├── update-ios.py                 Safari 补充包生成脚本
 ├── ios/
 │   ├── safari-supplement.txt     37,358 条
@@ -120,5 +120,5 @@ https://raw.githubusercontent.com/Savues/adguard-rules/main/ss/rules/cn-routes.t
 - 8 条规则覆盖 50% 拦截，128 条覆盖 90%
 - 新增域名 90.5% 来自 HaGeZi multi（该列表每天 release 2 次）
 - **换 HaGeZi `light.txt`：实测 0 命中损失**（546 条命中里 multi 覆盖 324、light 321，仅 multi 独有 = 0）
-- 预计规则 351k → 约 270k，AGH RSS 101 MB → 78–82 MB
-- 暂不执行，继续观察内存
+- 2026-12-18 执行：HaGeZi Multi → Light；AGH 规则 356,196 → 309,438 条，RSS 约 100 → 83.5 MB
+- 879 条触发规则复测 0 损失；`merge.yml` 已改，workflow commit `58aabcfb`
