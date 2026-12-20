@@ -140,6 +140,7 @@ firefly.adobe.io
 fireworks.ai
 flow.google
 flow.google.com
+g.ai
 gamma.app
 gateway.bingviz.microsoft.net
 gateway.bingviz.microsoftapp.net
@@ -244,6 +245,7 @@ openaiassets.blob.core.windows.net
 openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 openaicom.imgix.net
 openaicomproductionae4b.blob.core.windows.net
+openaifoundation.org
 openaimerge.com
 openart.ai
 openclaw.ai

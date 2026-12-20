@@ -1750,6 +1750,7 @@ efcc.org.hk
 effers.com
 efksoft.com
 efukt.com
+ehgt.org
 eic-av.com
 eigent.ai
 eireinikotaerukai.com
@@ -3222,6 +3223,7 @@ ithelp.ithome.com.tw
 itiger.com
 itigerup.com
 its.caltech.edu
+itsacg.com
 itsaol.com
 itshidden.com
 itsky.it
@@ -3860,6 +3862,7 @@ mo.nightlife141.com
 mobatek.net
 mobile01.com
 mobileways.de
+mobilism.org
 moby.to
 mobypicture.com
 mod.io
@@ -4125,6 +4128,7 @@ nfscofficial.com
 nftstorage.link
 nga.mil
 ngensis.com
+nhentai.com
 nhentai.net
 nhi.gov.tw
 nhk-ondemand.jp
@@ -4337,6 +4341,7 @@ openaiassets.blob.core.windows.net
 openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 openaicom.imgix.net
 openaicomproductionae4b.blob.core.windows.net
+openaifoundation.org
 openaimerge.com
 openapi-quote.longbridge.cn
 openapi-trade.longbridge.cn
