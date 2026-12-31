@@ -1,10 +1,10 @@
 ! Title: AdGuard for iOS Safari Supplement
 ! Description: 与已订阅的 6 个 AdGuard iOS 列表及路由器 DNS 规则互补，仅补充 DNS 层无法实现的规则
 ! Homepage: https://github.com/Savues/adguard-rules
-! Rules: 38649
-! Updated: 2026-12-30 01:33 UTC
+! Rules: 38644
+! Updated: 2026-12-31 01:17 UTC
 ! Compatible: AdGuard for iOS / Safari Content Blocker
-! Breakdown: network 12685, cosmetic 25964
+! Breakdown: network 12674, cosmetic 25970
 !
 &ad*&puid=*&uid=*=show
 &ad=*&referer=
@@ -139,7 +139,6 @@
 .co/js/ads/
 .com./$popup,domain=pornhub.com
 .com/*=bT1zdXY1JnI9
-.com/1784b8bs/
 .com/?Intr=$popup,third-party
 .com/ads?$popup
 .com/code.php?a=index&z=$script,third-party,xmlhttprequest
@@ -200,6 +199,7 @@
 .m.gxwztv.com^
 .m.kanshuzw.com^
 .m.muyuge.com^
+.m.qiuwu.net^
 .m.wenxuemi.cc^
 .m.zineworm.com^
 .mp4?*sdtfrom=&$domain=m.v.qq.com
@@ -212,6 +212,7 @@
 .oeya.com/$domain=realtw.com
 .org/js/ads/
 .php?zoneid=$script
+.ppys.com/detail
 .prebid-bundle.js$script
 .prtrackings.com$popup
 .qidian.com/bgImg.
@@ -253,6 +254,7 @@
 /1905/1905.
 /1linbAte_mplatk/*
 /1skwwd.
+/1xhtml?$script,third-party
 /2me3/true.js
 /300-600_
 /300250/*
@@ -309,6 +311,7 @@
 /AdverJS/*
 /BadwebRemindPage.aspx?param=$popup,third-party
 /BrandXuanDong.js
+/Code/pccpcv.php
 /CodeFiles/*.aspx?placeid=$third-party
 /EZ-YAHOO/*$domain=ezvivi.com
 /GAOGAO/*.aspx?id=
@@ -413,6 +416,7 @@
 /adServe/*$popup
 /adStuffFile/*
 /ad_
+/ad_360_$domain=somanhua.com
 /ad_728.jpg$image
 /ad_bottom.jpg$image
 /ad_manager/*$image,script
@@ -1138,7 +1142,6 @@
 /prbt/v1/ads/?_=
 /prebid5.$script
 /price.cheshi.com.cn^
-/prism_ad/*$script
 /processing/impressions.asp?$image
 /prod/go.html?$popup
 /prod/redirect.html?lu=$popup
@@ -1223,7 +1226,6 @@
 /secretmine_out.js
 /senddata?site=banner
 /servead/request/*$script,subdocument
-/serveads.php$script
 /set_adcode?$image
 /sfsafsadfjbbj-dsafjnb-1321533417.
 /shangyk1z5o3o.js
@@ -1290,6 +1292,7 @@
 /statIwt_
 /static/69shuba/69.js
 /static/common/js/djlib_
+/static/fushuba/js/wap.js
 /static/js/bds_
 /static/localStorage.
 /static/tb/kyqp.gif
@@ -1873,6 +1876,7 @@
 @@||gtimg.cn/images/nz/cp/*/adimg.png$domain=qq.com
 @@||guancha.cn/ad/m_
 @@||gunosy.co.jp/img/ad/$image,~third-party
+@@||h1g.jp/img/ad/ad_heigu.html$~third-party
 @@||hanjubaike.com^$script,~third-party
 @@||hanjuwang.net^$script,~third-party
 @@||hao123img.com/resource/zt/widget/service/util/clickTrack.
@@ -2320,6 +2324,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||107.149.18.1/j/*.js$domain=6161bb.com
 ||107.150.50.34^
 ||107788.com^$third-party
+||10e7c46519.com^
 ||10fang.com/static/skin/tfy/layer/layer.js
 ||11.mydrivers.com/drivers/
 ||111cn.net/gg_ad/
@@ -2505,6 +2510,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||188.42.84.23^
 ||188.42.84.23^$popup
 ||188soft.com/js/PCsoftDetailAD.js
+||189.cn/actpush/$popup,third-party
 ||189.cn/dns/
 ||189.cn^*/push/$third-party
 ||189.gd^*.html?p=$popup,third-party
@@ -2910,7 +2916,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||4tube.com/iframe/$third-party
 ||4tube.com/nyordo.js
 ||4wank.com/bump/
-||4wty5g4qw87ibmoc.rest^
 ||5.45.79.15^$popup
 ||5.61.55.143^$popup
 ||500xxxx.com/go.js
@@ -2987,6 +2992,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||52rd.com/Pic2/*_600_60
 ||52tian.net^*/xuanfu.js
 ||52waha.com/static/js/func_bbs.js
+||52wmb.com/2014js/cn_
 ||52xiyou.com^$third-party
 ||52xkdy.com/pmc/
 ||52z.com/images/52zgg/
@@ -3065,6 +3071,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||600km.com/template/*/ad/
 ||600zi.com^$third-party
 ||601654.com^
+||6080aa.com/template/*/images/g_js/
 ||6080ai.com^$script
 ||61.10.2.86/dev/xopen.php
 ||612.com^$third-party
@@ -3109,6 +3116,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||6kwan.com^
 ||6park.com/img/*0.gif
 ||6rooms.com/$image,domain=~6.cn
+||6uw7v7297jb1epo21mmixqee136xic.cfd^
 ||6v4.cn^$third-party
 ||6vhao.tv/d/
 ||70.86.24.120:8060/
@@ -3468,6 +3476,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||adf01.net^$third-party
 ||adfgetlink.net^$popup
 ||adfoc.us^$script,third-party
+||adfractal.com^$popup
 ||adgage.es^$third-party
 ||adgatemedia.com^$third-party
 ||adgebra.in^$third-party
@@ -3737,7 +3746,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||adstuna.com^$third-party
 ||adsupplyads.com^$popup
 ||adsupplyads.net^$popup
-||adsurve.com^$popup
 ||adsvert.com^$third-party
 ||adsystem*.*^
 ||adtagj.portal-factory.com^
@@ -3867,7 +3875,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||aigeno.com^$popup
 ||aili.com^$third-party
 ||aim4media.com^$third-party
-||aimdqweomopkk.website^
 ||aimg.shangdu.com/$script,image
 ||aimging.com^$popup
 ||aipai.com/rsd/
@@ -4150,7 +4157,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||arborerplanful.shop^$popup
 ||arcadebannerexchange.org^$third-party
 ||arcadechain.com^$third-party
-||arcticjufullery.cfd^
 ||ardslediana.com^$popup
 ||ark.le.com/s?vid=
 ||armanet.co^$third-party
@@ -4268,7 +4274,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||ax1x.com^$domain=caibaojian.com|hktvyb.com|zzvips.com
 ||ax1x.com^$domain=caibaojian.com|htcui.com|nutgeek.com
 ||axiaffiliates.com^$third-party
-||axkhcypzaatw.in^
 ||axm.am/am.ads.js
 ||axutongxue.*/js/yes.
 ||ayxz.com/images/$script
@@ -4297,6 +4302,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||babesinporn.com^*/istripper/
 ||babesmachine.com/images/babesmachine.com/friendimages/
 ||baby-kingdom.com/reqsads?
+||bachashuku.cc/scripts/ad/
 ||backchina.com/banners/
 ||backgroundrunway.com^$popup
 ||backgrounds.wetransfer.net/*.mp4$media
@@ -4415,7 +4421,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||bavei.com/img/*.png
 ||bayshorline.com^$popup
 ||bb1429.com^
-||bbcf2be727.com^
 ||bbci.co.uk/plugins/dfpAdsHTML/
 ||bbcrgate.com^$popup
 ||bbcwebhosting.com^$popup
@@ -4508,7 +4513,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||bernama.com/storage/banner/
 ||bescore.com/libs/e.js
 ||bescore.com/load?
-||beshearmyopias.com^
 ||best-global-apps.com^$popup
 ||best-offer-for-you.com^$popup
 ||best-vpn-app.com^$popup
@@ -4516,6 +4520,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||bestadsforyou.com^$popup
 ||bestanimegame.com^$popup
 ||bestblackhatforum.com/images/my_compas/
+||bestborder.biz^
 ||bestbuy.7tiv.net^
 ||bestchainconnection.com^$popup
 ||bestcleaner.online^$popup
@@ -4580,7 +4585,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||biduoxs.com/js/zhong.js
 ||bidverdrs.com^$popup
 ||bidvertiser.com^$popup
-||bidvertiser.com^$third-party
 ||biepa.net/mm2019/sy_
 ||biepa.net/vjs/hf.js
 ||big-bang-ads.com^
@@ -4617,6 +4621,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||bioon.com/xy/article/img/zhi_neng_xibao_fenxi.png
 ||biphic.com^$popup
 ||biqiuge5.org/mo.
+||biqivge.cc/js/d
 ||biqivge.cc/js/p
 ||biqqc.com/ps/data.js
 ||biquga.com/js/jvs.
@@ -4848,6 +4853,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||bubulai.com/js/zv.js
 ||bucketsofbanners.com^$third-party
 ||budurl.com^$third-party
+||bufingarribes.com^$popup
 ||bugsfighter.com/wp-content/uploads/2020/07/malwarebytes-banner.jpg
 ||buleor.com^$third-party
 ||bullchat.com/sponsor/
@@ -4979,15 +4985,12 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||capacitygrid.com^$third-party
 ||capital.com/widgets/$third-party
 ||car.pchome.com.tw/iframe/news_iframe.
-||caranddriver.com/inventory/
 ||carbonads.net^$third-party
 ||cardboardcrispyrover.com^$popup
 ||cards.thriftytraveler.com/widget/
 ||careerwebsite.com/distrib_pages/jobs.cfm?
 ||carexpert.com.tw/wp-content/uploads/*800x90.
 ||carfax.com/img_myap/
-||caringcafe.info^
-||carzergeezuma.space^
 ||cas.*.criteo.com^
 ||cashgzb.com^$popup
 ||cashthat.com^$third-party
@@ -5050,6 +5053,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||cdnaz.win/pop-ad.js
 ||cdncg.com^*/kangmey
 ||cdncg.com^*/peiyinquan
+||cdndm.com/12/2016/$domain=1kkk.com|dm5.com
 ||cdndm.com/3/2015/$domain=1kkk.com|dm5.com
 ||cdndm.com^*/js/newtc.js
 ||cdndm5.com^*/ad_360_
@@ -5116,6 +5120,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||chexun.net/images/sales//cxgg/
 ||chicks4date.com^$popup
 ||chikiporn.com/sqkqzwrecy/
+||childrendreami.com^$popup
 ||china.cn/js/common/local_hydn/
 ||china.com.cn/2016ads/
 ||china.com.cn/statics/js/henan/ad/
@@ -5306,6 +5311,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||clientaccess.10086.cn/biz-orange/SN/nativeInterface/printLog
 ||clips4sale.com^$domain=mrdeepfakes.com
 ||clixco.in^$third-party
+||clixcrafts.com^$popup
 ||clk1011.com^
 ||clk1015.com^
 ||clkfeed.com^$popup
@@ -5399,6 +5405,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||cocounion.gao7.com/core^
 ||code4us.com^$popup
 ||codeadnetwork.com^
+||codeceo.com/images/*/boxuegu
 ||codeceo.com/images/2020/04/kaikebabanner.png
 ||codedexchange.com^$popup
 ||codegown.care^$third-party
@@ -5539,6 +5546,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||cpagrip.com^$third-party
 ||cpalead.com^$third-party
 ||cpbl-elta.cdn.hinet.net/web/images/ad_
+||cpdntvdksgqzy.site^
 ||cpfclassifieds.com^$third-party
 ||cpkshop.com/campaign/$third-party
 ||cpmaf.com^$third-party
@@ -5658,6 +5666,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||d3mmnnn9s2dcmq.cloudfront.net/shim/embed.js
 ||d77777777.com^
 ||d85wutc1n854v.cloudfront.net^$domain=~wrapbootstrap.com
+||da-fan-shu.cn/images/kuaijie.jpg
 ||da.duowan.com/loc/
 ||da.hornbach.*^
 ||daba.tv/Runtime/js/$script
@@ -5781,9 +5790,9 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||dev.to^*/bb/post_body_bottom^
 ||dev.to^*/bb/post_comments^
 ||dev.to^*/bb/post_sidebar^
+||dev.to^*/billboards/post_body_bottom^
 ||dev.to^*/billboards/post_comments^
 ||dev.to^*/billboards/post_sidebar^
-||dev2pub.com^$third-party
 ||devaluequalmrelative.com^$popup
 ||developermedia.com^$third-party
 ||devopscon.io/session-qualification/$subdocument
@@ -5813,7 +5822,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||diediao.com^
 ||diediao123.com/js/db.js
 ||dieka888.com/app_ad/
-||dieujyhfuc.com^
 ||diezhanmi.net/js/aa^
 ||diezhanmi.net/js/xin^
 ||difice-milton.com^$popup
@@ -5822,7 +5830,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||digital-ads.s3.amazonaws.com^
 ||digitaladvertisingalliance.org^$third-party
 ||digitaldesire.com^$third-party
-||digitaldsp.com^$popup
 ||digitalmediaworld.tv/images/banners/
 ||digitaloceanspaces.com/advertise/$domain=unb.com.bd
 ||digitalpush.org^$third-party
@@ -5975,6 +5982,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||dreamine.com^$third-party
 ||dreamteamaffiliates.com^$popup
 ||dreamytabs.com^$popup
+||drinvexis.com^$popup
 ||drive.com.au/ads/
 ||dropkickmedia.com^$third-party
 ||drsmediaexchange.com^$popup
@@ -5983,6 +5991,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||drvsky.com/js/jolimark.gif
 ||dsb68d.com^$popup
 ||dscgirls.live/*/vast$third-party
+||dshangyan.com/pc/advertising/
 ||dsp*.youdao.com^
 ||dsp.colpirio.com^
 ||dsp.lenovo.com.cn^*&clientType=api|
@@ -5995,7 +6004,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||duanmeiwen.com/static/cpt/img/write_right_float.png
 ||duapp.com^$domain=bjmama.com|gzmama.com
 ||duapp.com^$domain=sexcar.cn
-||duarchygotraja.cyou^
 ||duba.com/baidu
 ||duba.com/dhads?id=
 ||duba.com/level2/rmd.js
@@ -6012,7 +6020,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||dwstatic.com^*/p/livetip/
 ||dx-wscdncnc.inter.71edge.com/videos/other^$media
 ||dx.com/affiliate/
-||dxleqwrns.online^
 ||dxtv1.com^$popup
 ||dy2018.com/e/public/ViewClick/?classid=
 ||dybz*/js/html*.js
@@ -6116,6 +6123,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||edonhisdhi.com^$popup
 ||edttmar.com^$popup
 ||edu.51cto.com/js/edu-ad.js
+||educity.cn/self_text/text_disp.aspx?id=
 ||ee021.com/Runtime/js/
 ||eepw.com.cn/event/action/rightbd/microchip*.js
 ||eepw.com.cn/pub/js/TopFullScreen.js
@@ -6128,7 +6136,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||egamiplatform.tv^$third-party
 ||egmyz.com^$popup
 ||egraglauvoathog.com^$popup
-||ehpikdindttnq.space^
 ||eiteribesshaints.com^$popup
 ||elecfans.com/images/*/675x90.
 ||elecfans.com/skin-*/images/banner_ad
@@ -6174,7 +6181,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||entensity.net/crap/
 ||enter.javhd.com/track/
 ||entjgcr.com^$popup
-||entose.xyz^
 ||entterto.com^$popup
 ||enus.douyucdn.cn/venus/release/rn/checkPackage?
 ||eofst.com^$popup
@@ -6216,7 +6222,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||etf88.com/swf/
 ||ethereumads.com^$third-party
 ||etherscan.io/images/gen/cons_gt_
-||etiquette33.com^
 ||etology.com^$third-party
 ||etools.ch/scripts/ad-engine.js
 ||ettoday.net/events/ad-tab/
@@ -6335,7 +6340,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||fc.lc/CustomTheme/img/ref$third-party
 ||fcai.com/ifengIndex.html
 ||fccxgjg.com^
-||fcrcxnwmvgqtt.space^
 ||fd173.cn/fzent/*ad$script
 ||fdc.com.cn^*adv
 ||fdc.my0511.com^$script
@@ -6361,7 +6365,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||fetishshrine.com/js/customscript.js
 ||fffeeeq.com^
 ||fhserve.com^$popup
-||ficdsccedujqj.site^
 ||fiinnancesur.com^$popup
 ||file-upload.net/include/mitte-orig.php
 ||file.market.xiaomi.com/download/AppStore/
@@ -6541,7 +6544,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||funniestpins.com/istripper-black-small.jpg$third-party
 ||funshion.net.cn^
 ||funshipin.com/v1/js/footerhongbao.js
-||furanswinded.cyou^
 ||fuse-cloud.com^$popup
 ||futbollatam.com/ads.js
 ||futuresite.register.com/us?
@@ -6596,6 +6598,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||game.9xzj.com^$third-party
 ||game2.cn^$third-party
 ||game333.net/aainset/
+||gamebassadors.network^$popup
 ||gamecopyworld.com/*.php?
 ||gamecopyworld.com/aa/
 ||gamecopyworld.com/js/pp.js
@@ -6615,6 +6618,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||games.masque.com/util/crossPromo/crossPromo.php?id=
 ||games.mobileapi.hupu.com/1/7.3.2/link/
 ||games.qq.com/playgame/gamesad/js/swfobject.js
+||gamesports.net/monkey_
 ||gameustalks.com/js/common_ad.js
 ||gamezon.top^$popup
 ||gamezop.com/creatives/$image,third-party
@@ -6624,7 +6628,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||gammae.com/famedollars/$third-party
 ||gammamkt.com^$popup
 ||gangjuw.com/style/lmjs/
-||gangwaynumberprivacy.com^$popup
 ||ganimg.com/images/*.gif
 ||ganimgs.com/images/*.gif
 ||ganja.com^$popup,third-party
@@ -6674,7 +6677,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||gegeyingshi.com/template/*/images/g_js/
 ||geiyujieda.com^
 ||generalblue.com/js/pages/shared/lazyads.min.js
-||genettepotware.cyou^
 ||gensonal.com^$popup
 ||gentent.stre4mplay.one^$popup
 ||geo.dailymotion.com^$script,domain=wol.gg
@@ -6807,7 +6809,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||gophykopta.com^$popup
 ||gopjn.com/b/
 ||gopjn.com/i/
-||goraccoheraus.com^
 ||gorgon.youdao.com/gorgon/request.s
 ||gositego.live^$popup
 ||gostats.*^
@@ -6823,6 +6824,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||goupu.org/1files/guidebar/
 ||gouzhibao.cn^
 ||govevents.com/display-file/
+||goynplljfeqfccxm3mjy2qm5xv9v2ib.rest^
 ||gplinks.in^$third-party
 ||gpxz.com/js2/
 ||grabclix.com^$popup
@@ -6881,6 +6883,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||gtimg.com/sports/000_AD/
 ||gtimg.com/sports/qingyang/
 ||gtimg.com/v/pics/hv1/88/83/1734/112774603.jpg
+||gtimg.com/www/mobi/js/app-bar-
 ||gtimg.com^*/adv/
 ||gtpso.com/Home/TopSdk/getFavCoupItems
 ||guanggao*.*^
@@ -7193,7 +7196,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||howboxmaa.site^$popup
 ||howsliferightnow.com^$popup
 ||howtogeek.com/emv2/
-||hprligvddjhcx.space^
 ||hqbang.com/api/
 ||hqcx.net/images/baidu.jpg
 ||hqcx.net/index.php?m=poster&
@@ -7240,7 +7242,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||hugregregy.pro^$popup
 ||huhumh.com/js/
 ||huibaihe.net/js/dddd.js
-||huibaihe.net/static/730-580.
 ||huimg.cn/e/hd.e.wap.
 ||huluads.info^$popup
 ||huluxia.com^$domain=m.imomoe.la
@@ -7324,6 +7325,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||idreammedia.com^$third-party
 ||idrive.com/include/images/idrive-120240.png
 ||ieforex.com/r/cms/www/red/red2/images/*0.
+||iehbawfxbbcpp.space^
 ||ientent.stre4mplay.one^$popup
 ||iface2.iqiyi.com/control/3.0^
 ||iface2.iqiyi.com/views_pop/3.0^
@@ -7418,7 +7420,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||iiilab.com/sponsor
 ||iis7.com/ys/css2018/ggw.js
 ||ijinshan.com/images/gk/game
-||ijtxkysdalupl.website^
 ||ik123.com/js/dd.js
 ||ikafan.com/js/novel.js
 ||ikafan.com/upload/image/iqiyi_
@@ -7633,7 +7634,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||iqshw.com/d/js/m/thea
 ||iqtfy.com/upload/vod/620.gif
 ||irchan.com^
-||irrapzvycgpen.online^
 ||irs01.
 ||irtya.com^$popup
 ||is-tracking-pixel-api-prod.appspot.com^
@@ -7666,6 +7666,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||itc.cn/mdevp/*-advert/
 ||itc.cn/w/u/0/old-insertAd-
 ||itheat.com/?show=
+||ithome.com/api/lapin/
 ||ithome.com/file/js/lapin-load.js
 ||ithome.com/file/js/money/
 ||ithome.com/images/1068.jpg
@@ -7696,6 +7697,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||itweb.co.za^*/sponsors
 ||itxueyuan.com/advPicture/
 ||itxueyuan.com^*.mp4
+||iupian.com/mstyle/js/topinfo.js
 ||ivisa.com/widgets/*utm_medium=affiliate$subdocument,third-party
 ||iwan.$third-party
 ||iwanttodeliver.com^$popup
@@ -7725,7 +7727,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||jandan.net^*/moyu.png
 ||jango.com^$third-party
 ||jasmin.com^$popup,third-party
-||jaspfrundel.rest^
 ||jav-bukkake.net/images/download-bukkake.jpg
 ||jav.sb/videojs/300.php
 ||jav23.com^
@@ -7768,7 +7769,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||jegiopad.top^$popup
 ||jennylist.xyz/t63fd79f7055.js
 ||jeroud.com^$popup
-||jftqxioiiyygt.online^
 ||jfzx.tv/js/sb/
 ||jialingmm.net/dm/tj.js
 ||jialingmm.net/img/gdw.jpg
@@ -7987,7 +7987,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||kaitongyewu.com^
 ||kaitoupiao.com^
 ||kaixin001.com.cn/js/cpm-
-||kajeputrodwoodransom.cyou^
 ||kalvin.cn/page/img/
 ||kami-labs.fr/*/ads-widget.js
 ||kami-labs.fr/*/house-ads.js
@@ -8109,6 +8108,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||koyi.pub/wp-content/plugins/dh-anti-adblocker/
 ||koyso.com/aclib.js
 ||koyso.com/static/js/abcd.
+||kpmlyuzfwjvnu.space^
 ||kpopsingers.com/*.php?t=
 ||kppt.cc/zb_system/script/common.js
 ||kppt.cc/zhifu.jpg
@@ -8117,6 +8117,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||kssms.com/click/play.
 ||kt51.com/images/kt51.gif
 ||kt51.com/wz.jpg
+||ktiojwzmu.in^
 ||ktzhk.com/file/adv/
 ||kuaicad.com/rest/common/getConfigureByName?
 ||kuaidi100.com/images/kuaidi/201612081*4
@@ -8132,7 +8133,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||kuazhi.com/kuazhi_click.
 ||kuazhi.com/zb_users/plugin/allshow/js/main.
 ||kudifish.com^
-||kuexfiltvpbqx.website^
 ||kugo.cc^$third-party
 ||kuheju.com^$popup
 ||kuhou.com^$third-party
@@ -8148,7 +8148,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||kuwaittimes.com/uploads/ads/
 ||kviso.com/js/top.js
 ||kwflvcdn.000dn.com^*.flv
-||kwwvrtwrgtcmi.site^
 ||kxd56.com/qq.js
 ||kxd56.com/tg.gif
 ||kxmav2.com^
@@ -8399,7 +8398,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||lmp3.org^$popup
 ||lnkgt.com^$popup
 ||lnks.gd^
-||lnnnfgzqvrgtr.website^
 ||lnzq5.com/js/
 ||lnzqw.net/js/
 ||localau.vip/plugin/ad_
@@ -8471,7 +8469,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||ltkcdn.net/ltkrev.js
 ||ltn.com.tw/js/ad_door.js
 ||ltsdl.qq.com/$xmlhttprequest
-||ltwskshuieomx.site^
 ||ltxs.me/js/wap.js
 ||lu228.com/ajs/
 ||lucidcommerce.com^$third-party
@@ -8509,6 +8506,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||lywww.com/header_pic.php
 ||lyztdz.com^
 ||lz13.cn/THEMES/shouji/TEMPLATE/js/ms.js
+||lzbao.net/syster.
 ||lzyysw.com/upload/
 ||m-ali.ykimg.com/product/image^
 ||m-vali.cp31.ott.cibntv.net*.mp4
@@ -8594,6 +8592,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||macfans.org/images/*/980x
 ||macfans.org/vip/
 ||machineseeker.com/data/ofni/
+||macx.cn/js/jquery.$domain=game.macx.cn
 ||madeupice.com^$popup
 ||mafroad.com^$popup
 ||magedu.com/wp-content/uploads/*/xwzx
@@ -9064,7 +9063,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||nanfengyl.com/static/js/zdad.js
 ||nangong2.com^
 ||nanoadexchange.com^$popup
-||naqcghaj5w.com^
 ||naquan.com/packages/assets/js/jquery.reveal.js
 ||nasosettoourm.com^$popup
 ||nasssmedia.com^$popup
@@ -9175,7 +9173,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||ngfruitiesmatc.info^$popup
 ||nhentai.com/images/offers/ga/desktop/
 ||nicatethebene.info^$popup
-||nickeysshogs.com^
 ||nightbesties.com^$popup
 ||nigroopheert.com^$popup
 ||nihaovcd.com/js/neirong
@@ -9200,6 +9197,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||nnnwwwe.com^
 ||nnteens.com/ad$subdocument
 ||no1.168abc.net/upload/
+||noftyyuduqjsh.site^
 ||nomadsbrand.com^$popup
 ||nomadsfit.com^$popup
 ||noohapou.com^$popup
@@ -9240,6 +9238,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||nudepatch.net/dynbak.min.js
 ||nudepatch.net/edaea0fd3b2c.j
 ||nuffnang.com.cn^$third-party
+||nulltm.com/adv.js
 ||nutaku.net/images/lp/$popup
 ||nutaku.net/signup/$popup
 ||nutchaungong.com^$popup
@@ -9261,14 +9260,13 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||nythingamglad.com^$popup
 ||nz04com.com/aabdd/
 ||nzaza.com^
-||nzgdmszznxtuk.site^
 ||nznoxxx.com^$popup
 ||o.socoms.net^$third-party
 ||oa-panther.data.aliyun.com^$third-party
 ||oa.hinews.cn/work/img/
+||objects.tremormedia.com^$~object,third-party
 ||oboxads.com^$third-party
 ||observerbd.com/ad/
-||obui7j3pi9phr1ww.cfd^
 ||ocelot.studio^$third-party
 ||ockremarkedon.com^$popup
 ||oclus.com^$third-party
@@ -9298,7 +9296,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||oglasi.posjetnica.com^
 ||ogtrk.net^$popup
 ||oh100.com/js/pubuliu.
-||ohihujfvvtqoj.site^
 ||ohmygore.com/ef_pub
 ||oilofasia.com/images/banners/
 ||oiwjcsh001.top^
@@ -9432,7 +9429,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||oyi9f1kbaj.com^$popup
 ||oyksoft.com/assets/images/*.gif
 ||oyksoft.com/show/b.
-||ozbhiwvf.in^
 ||ozcarcupboard.com^$popup
 ||ozelmedikal.com^$third-party
 ||p*-ad-sign.byteimg.com^
@@ -9493,7 +9489,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||parisjeroleinpg.com^$popup
 ||parking.godaddy.com^$third-party
 ||parkingcrew.net^$third-party
-||parrotthunder.mobi^
 ||parsec.media^$third-party
 ||partitiveretinstitution.com^$popup
 ||partner.pcloud.com/media/banners/*300250.png
@@ -9505,7 +9500,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||partners.etoro.com^$third-party
 ||partycasino.com^$third-party
 ||pasco.cc^
-||pashkaamnios.com^
 ||passfixx.com^$popup
 ||passtechusa.com^$popup
 ||pastemagazine.com/common/js/ads-
@@ -9585,10 +9579,10 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||pexels.com^*/sponsored_
 ||pexu.com^$popup
 ||pgdt.gtimg.cn/gdt/$domain=info.3g.qq.com
+||pgkozpsbzjrbz.website^
 ||pgl.example.com^
 ||pgl.example0101^
 ||pglstatp-toutiao.com/obj^
-||pgsrjncclwweg.space^
 ||ph-files.imgix.net/381feabc-7331-4b7e-a5be-1d606cf38c06.png$domain=producthunt.com
 ||ph-files.imgix.net/c160f39d-096a-4679-a8ef-eb68c537359c.png$domain=producthunt.com
 ||pharmnet.com.cn/cnbanner/
@@ -9657,7 +9651,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||pipipan.com/img/lanjuhua-aaa.png
 ||pipix.cc/gg.gif
 ||pipsol.net^$popup
-||piratebay.live/static/ads/
 ||piratecat.online/ads/
 ||pisshamster.com/prerolls/
 ||pixabay.com/static/img/publisher/*_ad_
@@ -9978,6 +9971,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||puzzle-slant.com/images/ad/
 ||pv.sohu.com/cityjson
 ||pvclouds.com^$popup
+||pwbmfdcouuhql.online^
 ||pwinsider.com/advertisement/
 ||pwrgamerz.com^$popup
 ||py.cn/src/img/pyy/
@@ -10000,7 +9994,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||qdimg.com/css/baidu.js|
 ||qdjimo.com/html/js/
 ||qdross.com/vip/
-||qdzzecpanmnnv.space^
 ||qertewrt.com^$popup
 ||qh.la/post.php
 ||qh.la/static/js/nrwzl.js
@@ -10061,6 +10054,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||qixingquan.com/api.php?mod=ad&adid=
 ||qixingquan.com/partner/
 ||qixingquan.com/qxq-images/dawangka.png
+||qixingquan.com/qxq-images/js/qxq_t.js
 ||qiyipic.com/common/*%E9%80%9A%E6%A0%8F
 ||qiyipic.com/common/*/225x230.jpg
 ||qiyipic.com/common/*/250-230.
@@ -10086,6 +10080,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||qiyu.iqiyi.com/p13n20?
 ||qiyue.com/statics/js/3g.js
 ||qiyun.org/images/js/*.htm
+||qk6.org/file/script/
 ||ql.tc^
 ||qm92.com^$third-party
 ||qmwxb.com/skins/2/images/qp001.gif
@@ -10145,6 +10140,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||quantumws.net^$third-party
 ||quapp.1122dh.com/adscom^
 ||questus.com^$third-party
+||quge66.com/jdjd/
 ||quixoticzest.com^$popup
 ||qulishi.com/js/*Adv.js|
 ||qumi.com^$third-party
@@ -10180,6 +10176,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||rabbitporno.com/iframes/
 ||rabbitsreviews.com/banners/
 ||racebets.com/media.php?
+||racistsowsenreins.cfd^
 ||radioreference.com/i/p4/tp/smPortalBanner.gif
 ||rads.realadmin.pl^
 ||raenonx.cc/scripts
@@ -10271,7 +10268,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||reliablebanners.com^$third-party
 ||reliablemore.com^$popup
 ||remax-malta.com/widget_new/$third-party
-||remembergirl.com^$popup
 ||reminews.com^$popup
 ||remote88.com^
 ||renminben.com^
@@ -10348,7 +10344,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||rochestertrend.com^$popup
 ||rockabox.co^
 ||rocketmedia24.com^$popup,third-party
-||roilesonuz.icu^
 ||roirocket.com^$third-party
 ||rolltrk4.com^$popup
 ||rolltrk9.com^$popup
@@ -10444,7 +10439,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||safarinow.com/affiliate-zone/
 ||safe-connection21.com^$popup
 ||safelinktracker.com^$third-party
-||safelinku.com/js/web-script.js
 ||sailthru.com^*/horizon.js
 ||sakuralive.com/dynamicbanner/
 ||salvador24.com^$third-party
@@ -10557,6 +10551,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||sentcss.com/get/cors/spread/
 ||senzapudore.it^$popup,third-party
 ||seo-overview.com^$popup
+||seojiaoshi.cn/banner/
 ||seowhy.com/ask/img/*gg
 ||ser678uikl.xyz^$popup
 ||serengeseba.com/static/view.js
@@ -10689,7 +10684,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||shufazidian.com/float/yanue.
 ||shufazidian.com/image/728x90ty.jpg
 ||shuffle.com/*&clickID=$popup
-||shuhaoxs.com/public/
 ||shuidixs.com/1.
 ||shulihua.net/js/gzlishi468google.js
 ||shulihua.net/js/gzlishigoogle.js
@@ -10828,8 +10822,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||snipercentral.com/images/banners/
 ||snmi.cn^$third-party
 ||snowdayonline.xyz^$popup
-||snowiebeefish.click^
-||snpwxdcappnsd.online^
 ||snrcash.com/profilerotator/$third-party
 ||sns-paopao.iqiyi.com/v2^
 ||snssdk.com/api/ad^
@@ -10976,7 +10968,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||st.motortrend.com/nitrous/
 ||staaqwe.com^$popup
 ||stake.mba/?c=$document
-||stallonbeleaptdolor.cyou^
 ||star-history.com/assets/sponsors/
 ||star-media.cn^$third-party
 ||staramuse.com/bmip/showg
@@ -11286,6 +11277,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||thanks.viewfr.com/webroot/ads/adsterra/
 ||the-adult-company.com^$third-party
 ||the-binary-trader.biz^$popup
+||thebrowsergame.com^$popup
 ||thecarconnections.com^$popup
 ||theepsie.com^$popup
 ||theerrortool.com^$popup
@@ -11575,6 +11567,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||trw12.com^$third-party
 ||try.opera.com^$popup
 ||ts.market.mi-img.com/thumbnail/gif/*/MusicServer^
+||tskcvuugbaasp.website^
 ||tsml.fun^$popup
 ||tsmodelstube.com/fun/$image,~third-party
 ||tt1069.com/or_pu_0604.js
@@ -11627,6 +11620,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||tw.beanfun.com/bfweb/NEW/commonlogin
 ||tw.buy.yahoo.com/?z=
 ||twavtv.com/js/jquery.colorbox
+||twigwisp.com^$popup
 ||twincdn.com/special/
 ||twincdn.com/video/
 ||twinfill.com^$popup
@@ -11673,17 +11667,17 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||udn.com.tw/upf/*_banners/BD/
 ||udn.com.tw/upf/2015_money/SSI/ad/
 ||udn.com/common/iframe/
+||udn.com/common2/iframe/
 ||udn.com^*/ad/
 ||udncoeln.com^
 ||uel-uel-fie.com^$popup
 ||ufile.cc/crod.js
 ||ufolm.com^$third-party
-||ugaihqdiysqju.site^
-||ugwvfenzjghhv.online^
 ||uhpdsplo.com^$popup
 ||uib.ff.avast.com^
 ||uil.cbs.baidu.com^$third-party
 ||uitopadxdy.com^$popup
+||ujquklphoxrim.site^
 ||ukcampsite.co.uk/banners/
 ||ukoffzeh.com^$popup
 ||ulogs.umeng
@@ -11692,6 +11686,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||uluai.com.cn/api/sc/j/moni.min.js$domain=m.ftchinese.com
 ||uluai.com.cn/rcmd^$domain=m.ftchinese.com
 ||um*.com^$third-party
+||um0592.com^
 ||um29.com/$third-party,~font,popup
 ||umengacs.
 ||umiwi.com^
@@ -11748,14 +11743,12 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||utopicmobile.com^$popup
 ||uty.micocc.com/api/ad^
 ||uu.domainforlite.com^
-||uucoqtmoqxqcu.space^
 ||uugtv.com/x/app/videoSpread?
 ||uum6.com/$third-party,~font,popup
 ||uviu.com/_xd/
 ||uwants.com/dfp_forum.php?au=Uwants_Web_
 ||uwants.com^*_prod.html
 ||uxmatters.com/images/sponsors/
-||uy2453txem.com^
 ||uyan.cc/$third-party
 ||v.cctv.com/flash/vd^
 ||v.center^$third-party
@@ -11868,7 +11861,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||vlexokrako.com^$popup
 ||vlexokrako.com^$third-party
 ||vlion.cn^$third-party
-||vlqoainlyqsgk.online^
 ||vnet.cn^*.html
 ||voc.com.cn/adsClick/
 ||voc.com.cn/static/web/js/creattwo11.js
@@ -11879,7 +11871,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||vokut.com^$popup
 ||volasim.com^
 ||voluum.com^
-||volvateaseptic.rest^
 ||voruftuiov.com^$popup
 ||voyeurhit.com/ffpqvfaczp/
 ||vpn-offers.org^$popup
@@ -11959,7 +11950,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||wdff.buzz/hengf.
 ||we-offer.com^$popup
 ||we560.com/js/*.js
-||weathercn.com/m_mobile/ad_image/
 ||weaveradrenaline.com^$popup
 ||web-adblocker.com^$popup
 ||web-hosting.net.my/banner/
@@ -12080,7 +12070,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||wordcount.im/js/ad.js
 ||workback.net^$popup
 ||workers.dev^$domain=axiang.cc
-||workers.dev^$domain=chartgo.com|chessgames.com|player.vidzee.wtf
 ||worldsbestcams.com^$third-party
 ||worthathousandwords.com^$third-party
 ||worthplaying.com/ad_left.html
@@ -12598,7 +12587,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||zdqx.com/statics/v1/images/gif/
 ||ze5.com^$third-party
 ||zenaps.com^$popup
-||zendoaright.com^
 ||zergnet.com/zerg.js
 ||zeropark.com^$third-party
 ||zeroredirect1.com^$popup
@@ -12617,6 +12605,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ||zhiboche.com/check.
 ||zhibok8.com/images/*.gif
 ||zhibok8.com/js/di
+||zhibok8.com/js/scroll.js
 ||zhidao.baidu.com/m/static^
 ||zhidao.baidu.com/mobile/ajax^
 ||zhihu.com/check_health
@@ -13225,7 +13214,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ###adHolder5
 ###adHolder6
 ###adHome
-###adHomeTop
 ###adIframe
 ###adInhouse
 ###adIsland
@@ -13579,7 +13567,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ###ad_video_belowPlayer
 ###ad_video_large
 ###ad_video_root
-###ad_wallpaper
 ###ad_wide
 ###ad_wide_box
 ###ad_wideboard
@@ -15342,6 +15329,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ###leftBanner-ad
 ###leftColumnAdContainer
 ###leftCouple
+###leftCouple1
 ###leftCouplet
 ###leftFloat + #rightFloat
 ###leftFloat1 + #rightFloat1
@@ -17519,7 +17507,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ##.ad-slot--mpu-banner-ad
 ##.ad-slot--rendered
 ##.ad-slot--right
-##.ad-slot--top
 ##.ad-slot--top-above-nav
 ##.ad-slot--top-banner-ad
 ##.ad-slot--wrapper
@@ -17619,7 +17606,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ##.ad-type-branding
 ##.ad-unit
 ##.ad-unit--leaderboard
-##.ad-unit-2
 ##.ad-unit-300
 ##.ad-unit-300-wrapper
 ##.ad-unit-horisontal
@@ -18180,7 +18166,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ##.ad__centered
 ##.ad__full--width
 ##.ad__image
-##.ad__in_article
 ##.ad__inline
 ##.ad__leaderboard
 ##.ad__mobi
@@ -18981,7 +18966,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ##.ads728x90
 ##.ads728x90-1
 ##.adsAdvert
-##.adsArea
 ##.adsBannerLink
 ##.adsBlockContainerHorizontal
 ##.adsBot
@@ -19499,7 +19483,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ##.adv-970-250-2
 ##.adv-aside
 ##.adv-background
-##.adv-bar
 ##.adv-border
 ##.adv-box-holder
 ##.adv-box-wrapper
@@ -20169,7 +20152,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ##.article_OutbrainContent
 ##.article__ad-holder
 ##.article__adblock
-##.article__adhesion
 ##.article__adv
 ##.article_ad_1
 ##.article_ad_2
@@ -21315,6 +21297,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ##.getads
 ##.gg1000
 ##.gg430
+##.gg_1
 ##.gg_2
 ##.gg_3
 ##.gg_4
@@ -21461,6 +21444,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ##.halfpage_ad
 ##.halfpage_ad_1
 ##.halfpage_ad_container
+##.hao123-unionad-pic
 ##.happy-inline-ad
 ##.has-adslot
 ##.has-fixed-bottom-ad
@@ -22072,7 +22056,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ##.mid-outbrain
 ##.mid-post-ad
 ##.mid-section-ad
-##.midAd
 ##.midAdv-cont2
 ##.midAdvert
 ##.mid_ad
@@ -22404,7 +22387,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ##.page-header_ad
 ##.page-wwads
 ##.pageAd
-##.pageAdSkinUrl
 ##.pageAds
 ##.pageFooterAd
 ##.pageGoogleAd
@@ -23329,7 +23311,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ##.text_ad_website
 ##.text_ads_2
 ##.text_ads_wrapper
-##.text_adv
 ##.textadContainer
 ##.textadbox
 ##.textadlink
@@ -23404,7 +23385,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ##.top-left-ad
 ##.top-post-ad
 ##.top-post-ads
-##.top-right-ad
 ##.top-side-advertisement
 ##.top-sidebar-ad
 ##.top-sidebar-adbox
@@ -23843,6 +23823,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ##[href^="https://mypatriotsupply.com/"] > img
 ##[href^="https://mypillow.com/"] > img
 ##[href^="https://mystore.com/"] > img
+##[href^="https://optimizedelite.com/"] > img
 ##[href^="https://shiftnetwork.infusionsoft.com/go/"] > img
 ##[href^="https://track.aftrk1.com/"]
 ##[href^="https://track.fiverr.com/visit/"] > img
@@ -23866,6 +23847,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ##a#wrapper_left_bg
 ##a-ad
 ##a.broad_roll
+##a.hengfu > img.hengfu
 ##a.outlink
 ##a[clickmode="cpt"]
 ##a[data-oburl^="https://paid.outbrain.com/network/redir?"]
@@ -24099,7 +24081,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 ##app-large-ad
 ##aside[aria-label="retailmedia.complimentarySponsored"]
 ##atf-ad-slot
-##body > .dbfh
 ##body[onload*="u()"] > #x
 ##bottomadblock
 ##broadstreet-zone-container
@@ -24285,6 +24266,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 13tv.top,freehao123.com##.box
 13tv.top,sina.com##.aditem
 141hongkong.com###dialog
+141hongkong.com##.wp.at
 148apps.com##.advnote
 158pic.com###gaosu
 160.com###w-advertisement
@@ -24719,7 +24701,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 4c.cn##div[id^="mid_ad"]
 4c.cn##div[id^="top_ad"]
 4dayweek.io##.notadvert-tile-wrapper
-4gamers.com.tw##.home-carousel-container
 4gamers.com.tw##img[alt="ads"]
 4k123.com##.comeing_wad,.a_pb
 4kzw.com,quanxiong.org,dijiuzww.com##[style="width:770px;height:260px"]
@@ -24747,6 +24728,7 @@ yse1234.com/template/phone/imagess/sdfwe.js
 51.ca##._51_a_c
 51.com###game_advlayer
 51.com##.couplet
+5119.cn##.xzbtn_new + .xzbtn_new
 5119.cn##div[class="downDz"]
 5156edu.com##[height="110"]
 5156edu.com##table[width="770"][bordercolordark="#FFFFFF"]
@@ -25057,7 +25039,6 @@ yse1234.com/template/phone/imagess/sdfwe.js
 91duba.com###leftBar
 91duba.com##.m_guess_like
 91duba.com,iduba.com##.jq_notice
-91porn.com##.preroll-blocker
 91porn.com,dizhi.i7p.work,i9p.co,caoporn.com##[src^="http://fans.bestvogue.com/fans/"],#ad_text,.ad_float_left,#ad_headerbanner
 91porn.fans,91porny.com,91porny.org,jiuse704.com,jiuse705.com,xn--sjqr38j.com#?##main > div[class][id]:-abp-has(.video-elem > a[rel="noopener nofollow"])
 91porn.fans,91porny.com,91porny.org,jiuse704.com,jiuse705.com,xn--sjqr38j.com#?##main > div[class][id]:-abp-has(> div > style)
@@ -27432,7 +27413,6 @@ coderutil.com##.search-module + a
 coderwall.com##._300x250
 codes51.com##div[id^="f21ac82b21eeb7322631b6aa94e17f"],div.imageplus-append-single-txt-big
 codex-resets.com##.sponsor-mobile
-codex-resets.com##.sponsor-rail
 codexiu.cn##.blog-twitter:first-child
 coin360.com##.b5BiRm
 coin360.com##.y49o7q
@@ -27500,7 +27480,6 @@ collinsdictionary.com##.topslot_container
 collive.com##.bottom_leaderboard
 collive.com##.spu-bg
 collive.com,strategicenergy.eu##.spu-box
-colnect.com##.cad-iframe
 colombiareports.com,miloserdov.org,mostlyblogging.com###custom_html-14
 colombotimes.lk##a[target="_blank"] img:not([src*="app.jpg"])
 coloradotimesrecorder.com##.adSidebar
@@ -27552,7 +27531,6 @@ computerweekly.com##.content-continues
 computerweekly.com##.pro-downloads-home
 conandaily.com,gamersocialclub.ca,hawaiireporter.com,michaelsavage.com##.wpa
 conjugacao-de-verbos.com,conjugacion.es,die-konjugation.de,the-conjugation.com###header_pub
-consequence.net##.ad-min-height-600
 consequence.net##.leaderboard-sticky
 conservativebrief.com##.stream-item-mag
 conservativefiringline.com##.az6l2zz4
@@ -27574,8 +27552,6 @@ convertingcolors.com##.c30
 cookingforengineers.com##.nothing
 cookingwithdog.com##.code-block-1
 cookist.com##.content-leaderboard
-cool-de.com###fwin_popadv
-cool-de.com###fwin_popadv_cover
 cool3c.com##div[style="width:98%;border:1px solid #ddd;padding:5px;margin-top:5px;"]
 coolaler.com###hd
 coolapk.com##P.under_title,DIV.under
@@ -27802,7 +27778,6 @@ cults3d.com##a.tbox-thumb[href^="https://us.store.flsun3d.com/"]
 cults3d.com##a.tbox-thumb[href^="https://www.kickstarter.com/"]
 cults3d.com##a.tbox-thumb[href^="https://www.sunlu.com/"]
 culturealberta.com##.mv-video-target
-culturemap.com,rightwingnews.com##.z-ad
 cumbriacrack.com,euromaidanpress.com##[data-hbwrap]
 cumlouder.com##.ads__block
 cumlouder.com##.banner-frame
@@ -29069,6 +29044,7 @@ files.im##a[href^="https://galaxyroms.net/?scr="]
 filesharingtalk.com##div[style="background-color: white; border-width: 2px; border-style: dashed; border-color: white;"]
 filext.com###b1c
 filext.com###b2c
+filext.com###b4c
 filext.com###ba1c
 filext.com##.a
 filmaker.cn###frame2gS3Ea
@@ -29782,6 +29758,7 @@ gizbot.com###oi-custom-camp
 gizbot.com##.oiadv
 gizbot.com,goodreturns.in,inc.com##div[style^="min-height: 250px"]
 gizchina.com##[id^="slot"]
+gizza.ai,mixonline.com,radioworld.com,thedaddy.li##.site-ad
 gkstk.com##.ad960,.adleft,.adsbygoogle
 gkstk.com##.layui-layer-shade
 gkstk.com,ufanw.com##.layui-layer
@@ -29852,6 +29829,7 @@ gongkong.com###dull_left
 gongkong.com###dull_right
 gonintendo.com###first-leaderboard
 good6000.com,good7000.com,kiss6000.com,kiss7000.com,kv130.com,kv700.com##table[bordercolor="#ffcc66"][width="900"]
+goodfon.com##.wallpapers__banner240
 goodmenproject.com##.GMP_728_top
 goodmenproject.com##.gmp-instream-wrap
 goodmorningamerica.com##.recirculation-module
@@ -30017,6 +29995,8 @@ gz630.com##.a_h,[height="60"],#diynavtop
 gzeromedia.com##.main__post-sponsored
 gzmama.com###mdvtips
 gzmama.com###zone_banner_1_new
+gzmama.com###zone_index_fullcolumn_2
+gzmama.com###zone_left_couplet
 gzmama.com###zone_right_couplet
 gzmama.com###zone_top_fullcolumn
 gznet.com##div#bannerads,div#mocoladver,div#specialpiece
@@ -30145,7 +30125,6 @@ hao123.com##.treasure-item
 hao123.com##.widget-topbanner
 hao123.com##a[class^="gameyixing-link-"]
 hao123.com##div[alog-alias="hot-goods"]
-hao123.com,sohu.com##.advertise
 hao4k.cn##.lineC_right
 hao7zhe.com##.a_mu,[width="150"][height="300"],.a_pt,.wp.a_f
 haodf.com##div.closeid,div[class^="index_bottom"]
@@ -30186,6 +30165,7 @@ hbzhan.com###rightAdv
 hc360.com###endAccessories1
 hc360.com###endAdBanner
 hc360.com###newAppBox
+hc360.com###newAppBox1
 hc360.com##.baidutuiguang
 hc360.com##.right_ad,.baidutuiguang,div[style="height:250px;"],#wrap1,.guang,.azixun,.ad-top,.ad-banner,#luckycatid,.pLeft,.fixed-banner,[id^="endBloadAd"],#endAdBanner,.ad-rb,[height="90"],.fgtp,.allyesAd4,.allyesAd5,.hide_layer,[class^="floor_bn wrap allyesAd"],[onmousedown^="return hcclick('?hcjsy_homepage=hcjsy_homepage_ad_banner_"],#Adv970_450,#ad-l,#ad-r,.adv,.top_adv,.news_adv
 hc360.com##a[href^="http://e.cn.miaozhen.com/"]
@@ -30934,6 +30914,7 @@ indy100.com###content_6
 indy100.com###content_7
 indy100.com###thirdparty01
 indy100.com##.addressed_cls
+indy100.com##[data-exs-config]
 indy100.com,tarladalal.com###top_banner
 indysmix.com,wzpl.com##.block-content > a[href^="https://sweetjack.com/local"]
 inews.co.uk##.inews__leaderboard
@@ -31061,6 +31042,7 @@ ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > st
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_right > table > tbody > tr > td > table
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###ecl-temai-category
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###ecl-temai-general
+ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###ecl-weigou-view-container
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###op_wiseapp
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com##.EC_newppim
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com##.ec_bdtg
@@ -31083,6 +31065,7 @@ ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com##div[class^="EC_pla
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com##div[class^="ecl"][class*="game"] > .c-border
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com##div[class^="ecl-edu-"]
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com##div[class^="ecr"][class*="game"]
+ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com##div[data-click="\7b \"rsv_srcid\":49516\7d "]
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com##div[id$="2"] ~ #\31 [data-click^="\7b \"rsv_bdr\":\"0\",\"p5\":"]
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com##div[id^="ecl-pc-game-"]
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com##div[srcid="13602"] > .c-border
@@ -31253,6 +31236,7 @@ itwire.com,nativenewsonline.net##.eb-init
 itxueyuan.com##a[href*="guanggaowei"]
 ivote.co.za##.bannerSm
 iwan.baidu.com###banner-box
+iwan.baidu.com###banner-info
 iwan.baidu.com###j-ditu
 iwan.baidu.com###j-media
 iwan.baidu.com###side-xbox
@@ -31286,6 +31270,7 @@ jakartaglobe.id##.underlay-ad
 jambase.com##.affixed-sidebar-adzzz
 jambase.com##.jb-homev3-sense-sidebar-wrap
 jamieoliver.com##.top-avocado
+jandan.net###sidebar > ul:nth-child(2)
 jandan.net##.goods2-list
 jandan.net##.post[style="padding-left:150px;width:336px;height:280px;"]
 jandan.net##INS.adsbygoogle,IMG[src="http://s.tankr.net/n/poketec.png"],#ads,#random-ads,#adsense
@@ -31346,6 +31331,7 @@ jc001.cn##.ADS
 jcrb.com##a[href^="http://www.abchina.com/"]
 jcwcn.com##.a_mu,.wp.a_t
 jd-bbs.com##div.a_h,div.a_pt,div.a_pr,div.a_pb,div.wp.a_t,div.wp.a_f,table[height="120"],div.bm.a_c,img[height="100"][width="900"]
+jdbbs.com###archy5
 jdbbs.com###portal_block_2826
 jdbbs.com##.a_h
 jdbbs.com##.adyihifi
@@ -31706,6 +31692,7 @@ kanman.com##[class^="w300"],#J_msg,.ggwarp
 kanogoma.com##.ad-ctr
 kanogoma.com##.sidebar-aside
 kaoyan.com##div.headerAd,div.subAd,div.artRad
+kaoyan1v1.com###showAD
 karachicorner.com##.divimg
 karnalguide.com##.two_third > .push20
 karryon.com.au###ko-ads-takeover
@@ -31957,7 +31944,6 @@ laredoute.*###hp-sponsored-banner
 laredoute.*##li[class*="sponsored-"]
 laredoute.be,laredoute.ch,laredoute.co.uk,laredoute.com,laredoute.de,laredoute.es,laredoute.fr,laredoute.gr,laredoute.it,laredoute.nl,laredoute.pt,laredoute.ru###hp-sponsored-banner
 lashou.com##div.com-client
-last.fm##.recs-feed-item--ad
 lastampausa.com##img[alt^="Static banner"]
 lasvegassun.com###ad-colB-
 lasvegassun.com##.articletoolset
@@ -32099,7 +32085,6 @@ libaclub.com##.ui-adsame
 libaclub.com#?#.ui-list-item:-abp-has(> .ui-list-item-title > a[onclick^="SendAd"])
 libble.eu##.adserver-container
 libertycity.net##[data-umami-event="Difmark Brand Click"]
-libertycity.net,vgtimes.com##.banner_in_news
 libhunt.com##.flex.mt-5.boxed
 libhunt.com##.sidebar-promo-boxed
 libhunt.com##.sponsors-list-content
@@ -32292,6 +32277,7 @@ ltn.com.tw##.suggest_full .C5
 ltn.com.tw##UL,div.ad_w300,div.app,ins.adsbygoogle
 luanren.com###diy1,DIV.bm.a_c + DIV[style],#diynavtop,#diyhlx01,#diyhlx8,#diy9,div[style^="width: 1000px; height: 60px;"],[class^="luanren_dbhfad"]
 luanren.com##.luanren_dbhfad
+luanren.com##.luanren_dbhfad2
 lufuli.com##ins.adsbygoogle
 lukedreyer.com##div[style$="width: 125px;z-index:2000;"]
 luxa.org##.MuiContainer-root:has(> ins.adsbygoogle)
@@ -32918,6 +32904,7 @@ motocity.com.tw###rotator
 motocity.com.tw##div#footer_ad,div#rotator
 motor1.com##.ap
 motor1.com##.m1_largeMPU
+motorauthority.com##.sq-block
 motorfans.com.cn##[class^="ad_"],.adsbygoogle
 motortrend.com##.cls-helper-250-90-250
 motortrend.com##.lg\:top-16
@@ -33058,6 +33045,7 @@ mui.com##.css-19m7kbw
 muinz.top##.module
 multi.xxx##[href^="https://prtord.com/"]
 multporn.net##.block-block:has(> .content > ins[data-zoneid])
+mumayi.com##.h80
 mumbrella.com.au##.bannerSide
 mumbrella.com.au##.featureBanner
 mumsnet.com##.min-h-\[360px\]
@@ -33504,7 +33492,6 @@ note.nkmk.me##.sticky-block
 notebookcheck.net##.nbc-right-float
 notebooks.com##.cb-block
 notes.io##.directMessageBanner
-notmeter.com##.exitlag-badge
 notmeter.com##[class*="ad-rail"]
 nottinghampost.com##.div-gpt-ad-vip-slot-wrapper
 nowcoder.com##.mini-banner
@@ -33875,6 +33862,7 @@ pcstats.com##table[width="866"]
 pcstore.com.tw###keyad-right
 pcstore.com.tw##.priority
 pcstore.com.tw##.priority1
+pcstore.com.tw##.priority_ad
 pcworks.cn##.md-show
 pcworks.cn##.xintheme-ad
 pcworld.com##.coupons
@@ -34819,7 +34807,6 @@ revolution935.com##.qt-sponsor
 revolvermag.com##.ad-leaderboard-foot
 revolvermag.com##.ad-leaderboard-head
 rextester.com##td[style="width:160px;padding-top:65px;"]
-rexxx.com##.bottom_banners
 rfidworld.com.cn###IOTVote2017Ad
 rfidworld.com.cn###divTopContainer
 rfidworld.com.cn##.indexBanner
@@ -35481,7 +35468,6 @@ sneakernews.com##.advertisement-section
 sneakernews.com##.full-width-ad-blk
 sneakernews.com##.site-header {top:0;}
 snowbrains.com##.fuse-slot-dynamic
-snowbrains.com,theconservativetreehouse.com,times.co.zm,treesofblue.com###text-6
 snowmagazine.com##.mod_banners
 so.131458.com##.tishi:first-child
 so.360.cn##div#m-spread-left,div#so_kw-ad,DIV.spread
@@ -35492,6 +35478,7 @@ so.com###e_map_idea_detail_lists
 so.com###js-mh-news-sdk-sad
 so.com###js-mod-fixed-float
 so.com###mohe-360pic_ext--normal
+so.com###mohe-biu_gouwu > .g-card
 so.com###mohe-etao_shangye
 so.com###mohe-gouwu > .g-shadow
 so.com###mohe-m-smzdm_haojia
@@ -35605,6 +35592,7 @@ sourceforge.net###top-placeholder
 south-plus.net###header > div:last-child
 south-plus.net###header > table:first-child > tbody > tr:first-child > td.banner:first-child > a:last-child
 southernliving.com##.karma-sticky-rail
+soyacincau.com##.scadslot-widget
 soyunpan.com###qblad
 soyunpan.com##.header-right,.adsbygoogle
 soyunpan.com##.jmwb
@@ -35633,6 +35621,7 @@ speedtest.cn##.aP-box
 speedtest.cn##.advertisingSpace
 speedtest.cn##.index-advertising
 speedtest.cn##.speed-top-ads
+speedtest.cn##.summer_logo
 speedtest.cn##.ticket618_logo
 speedtest.net##.pure-u-custom-wifi-recommendation
 spele.nl##.adblocker
@@ -35781,7 +35770,6 @@ stocksnap.io##.inline-carbon
 stockstar.com###dhwzl
 stockstar.com##.siteAd_l
 stockstar.com##.ss-ad-icon2
-stocktwits.com###bottom-nav-content
 stocktwits.com##.Primis_container__OlMHR
 stocktwits.com##.leading-none
 stocktwits.com##.min-h-\[320px\]
@@ -35992,6 +35980,7 @@ taxidrivermovie.com##a[href*="/category/"]
 taxidrivermovie.com##a[href*="mrskin.com/"]
 tbtdg.com###adblockWarning
 tbtdg.com##.reveal-modal-bg
+tbtdg.com##.s11text
 tbxt.com###headad2
 tbxt.com##[id^="headad"]
 tctmd.com##.advertisement-aside
@@ -36788,6 +36777,7 @@ tuliu.com##.zx-advertising-box
 tumutanzi.com###text-3
 tundraheadquarters.com##a[href^="http://www.tkqlhce.com/"]
 turtlecute.org##.notice_stack > button[role="link"][aria-label]
+tutiempo.net##.ContBannerTop
 tutorialspoint.com###adp_top_ads
 tutorialspoint.com###pg_top_ads
 tutorviacomputer.com##.topMargin15
@@ -37152,6 +37142,8 @@ vip.com##div.u-download-bar
 vipcn.com##.bnr,.ggzs_bottom,.adn,.Qad,.hz-bottom,.c_soft_button,#z_baidu
 viphd.co##.j_advert
 vipleague.tv##.b365ban
+vipotv.com###hide_vip:has(> .amazon-disclosure)
+vipotv.com###hide_vip:has(> a[href^="https://amzn.to/"])
 virginradio.co.uk##div[class^="css-"]:has(> .ad-outline)
 virtuagirlgirls.com###DynamicBackgroundWrapper
 visj.pw,94lsj.com,liusiji.com##[class*="-top-adv"],[src*=".sinaimg.cn"],[class^="mobile-adv"]
@@ -37369,6 +37361,7 @@ webdunia.com##.full_ads_block
 webfail.com###wf-d-300x250-sb1
 webgames.io###di-ai-left
 webgames.io###di-ai-right
+webgames.io###di-ai-right-big
 webhd.co##.J_advert
 webkaka.com###tdMidPic
 webkaka.com##a[href*=".simcentric."]
@@ -38144,6 +38137,7 @@ xiaoxiaoshuwu.com###ad_top,.adsbygoogle
 xiaoz.me###mygg
 xiaoz.me##.gg5
 xiaoz.me##.gg6
+xiaoz.me##.sidebar a > img
 xiaoz.me##.sidebar-left,[src^="https://cdn.xiaoz.me/wp-content/uploads/"]
 xiashanet.com###top_content
 xiazaizhijia.com###gg_2
@@ -38512,6 +38506,7 @@ zdzdm.com#@##share_list
 zeenews.india.com##.add-placeholder
 zeenews.india.com##.ads-box-300x250::before
 zeenews.india.com##[class^="ads-box"]
+zemail.me##div[wire\:name="ad-banner"]
 zerodm.com,zerodm.net##div.syad.border,div.top960
 zerohedge.com###in-content-video
 zerohedge.com##.native
